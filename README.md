@@ -114,3 +114,5 @@ git push -u origin main
 ## 🔒 Security & Medical Disclaimer
 
 *AuraHealth is a preventive lifestyle and health education tool. It does not replace professional medical diagnosis, emergency triage, or clinical prescriptions. Always consult a qualified medical professional for acute symptoms or changes to medication.*
+
+[![Architecture diagram of ankitapatel2007/swasthyaanubhuti](https://gitdiagram.com/ankitapatel2007/swasthyaanubhuti/diagram.png)](https://gitdiagram.com/ankitapatel2007/swasthyaanubhuti?utm_source=readme&utm_medium=picture)
